@@ -5,6 +5,7 @@ Solutions to problem sets and competitive programming problems in various langua
 ## Prefix Legend
 
 * `AOC` - [Advent of Code](https://adventofcode.com/)
+* `ICPC` - [International Collegiate Programming Contest](https://icpc.global/)
 * `PE` - [Project Euler](https://projecteuler.net/)
 * `UVA` - [UVa Online Judge](https://onlinejudge.org/)
 
@@ -298,6 +299,15 @@ Solutions to problem sets and competitive programming problems in various langua
 <td></td>
 <td></td>
 <td><a href="./AOC-2025-02A.hs">AOC-2025-02A.hs</a></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td><a href="./AOC-2025-02B.hs">AOC-2025-02B.hs</a></td>
 <td></td>
 <td></td>
 <td></td>
