@@ -52,7 +52,7 @@ fn main() {
     }
   }
 
-  if count > 3 {
+  if count != 3 {
     panic!("invalid input: there are not three most commom elements")
   }
 
