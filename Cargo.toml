@@ -120,6 +120,10 @@ name = "AOC-2024-11B"
 path = "AOC-2024-11B.rs"
 
 [[bin]]
+name = "AOC-2026-01A"
+path = "AOC-2026-01A.rs"
+
+[[bin]]
 name = "PE-001"
 path = "PE-001.rs"
 
