@@ -369,6 +369,24 @@ Solutions to problem sets and competitive programming problems in various langua
 <tr>
 <td></td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><a href="./AOC-2026-04A.py">AOC-2026-04A.py</a></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><a href="./AOC-2026-04B.py">AOC-2026-04B.py</a></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 <td><a href="./PE-001.go">PE-001.go</a></td>
 <td></td>
 <td><a href="./PE-001.jl">PE-001.jl</a></td>
